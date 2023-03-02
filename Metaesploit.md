@@ -22,11 +22,16 @@ MODULES:
 6. When you set the options you go for it tipping <exploit> 
 
 Metasploit MODULES (well-explained):
+
 En la dirección /usr/share/metasploit-framework/modules --> se encuentran los diferentes módulos que usa metasploit para el hacking.
 1. Exploit: for you tu take advantage of a system vulnerability (sorted by operating system)
 2. Payloads: access or control of the system, makes you own the system. Singles --> small pieces of code design to take 1 single actions. Stages --> they are used to create a communication between the attacker and the target. Stages --> very very large payload to give you full access to the system.
 3. Auxiliary: unique type of attacks. They allow you to scan the target system.
 4. Encoders: reencode pyaloads or exploits. Evasion techniques 
+5. Nops: no operation, causes the cpu to do nothing for an entire clock cicle. Allow a system to perform a specific code after you had exploited the buffer overflow.
+6. Post: after the system is been exploit. Extra pieces of functionality --> they allow you to do some things when you own the system.
+
+
 
 
 
