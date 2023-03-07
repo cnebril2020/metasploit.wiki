@@ -31,6 +31,15 @@ En la dirección /usr/share/metasploit-framework/modules --> se encuentran los d
 5. Nops: no operation, causes the cpu to do nothing for an entire clock cicle. Allow a system to perform a specific code after you had exploited the buffer overflow.
 6. Post: after the system is been exploit. Extra pieces of functionality --> they allow you to do some things when you own the system.
 
+AUXILIARY ESCANNERS:
+1. nmap --> to perform scann. ```nmap -sT <IP>```: detects the open ports of the target machine
+2. Manera mas discreta de hacer nmap para que el taget no lo detecte como un scan --> ```nmap -sS```
+3. to detect the ssh session that your target is running ("secure shell" --> connect between 2 comp): "search ssh_version" ; "use auxiliary/scanner/ssh/ssh_version", "options" and "set <...>"
+
+(Podemos explotar fácilmente máquinas vulnerables si están conectadas a la misma red wifi, por eso mismo es peligroso conectarse a wifis publicas que no sabes quien está mirando. )
+
+BASIC EXPLOITATION:
+1. 
 
 
 
